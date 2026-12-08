@@ -1591,11 +1591,7 @@ fn human_text_provenance() {
         ),
         (
             "attribution",
-            |r| {
-                pull(r)["body"] = json!(format!(
-                    "{SOURCED}\nGenerated-by: AI"
-                ))
-            },
+            |r| pull(r)["body"] = json!(format!("{SOURCED}\nGenerated-by: AI")),
             "body still has Generated-by attribution",
         ),
         (

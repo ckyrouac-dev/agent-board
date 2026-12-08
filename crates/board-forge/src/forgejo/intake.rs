@@ -500,10 +500,7 @@ mod tests {
                 items.iter().map(|i| i.source.id).collect::<Vec<_>>(),
                 [10, 20, 21, 22]
             );
-            assert_eq!(
-                items[1].source.body,
-                "Agent response\n\nGenerated-by: AI"
-            );
+            assert_eq!(items[1].source.body, "Agent response\n\nGenerated-by: AI");
             assert_eq!(items[1].source.created, "2026-10-30T02:00:00Z");
             assert!(items[2].source.pull_request);
             assert_eq!(items[0].repository, success[0]);
