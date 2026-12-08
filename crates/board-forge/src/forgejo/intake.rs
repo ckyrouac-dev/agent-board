@@ -502,7 +502,7 @@ mod tests {
             );
             assert_eq!(
                 items[1].source.body,
-                "Agent response\n\nGenerated-by: https://github.com/cgwalters/#llms"
+                "Agent response\n\nGenerated-by: AI"
             );
             assert_eq!(items[1].source.created, "2026-10-30T02:00:00Z");
             assert!(items[2].source.pull_request);

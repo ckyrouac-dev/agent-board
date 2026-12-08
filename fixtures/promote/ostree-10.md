@@ -28,7 +28,7 @@ Review: one pass with no blockers. Its libsoup3/bubblewrap/gjs suggestions are a
 
 Part of https://github.com/cgwalters-forge/ostree/issues/8
 
-Generated-by: https://github.com/cgwalters/#llms
+Generated-by: AI
 
 <!-- agentic-job-applied: 43755780244/0/0d41ee15c4bb76d5 -->
 

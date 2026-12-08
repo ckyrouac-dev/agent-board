@@ -48,7 +48,7 @@ pub use github::{github_item_url, is_github_login, parse_github_item, validate_g
 /// The attribution every bot-posted text ends with, the poll's and the
 /// supervisor executor's alike, unless agent-board.json's `generatedBy`
 /// names another ([`Footer`]).
-pub const FOOTER: &str = "Generated-by: https://github.com/cgwalters/#llms";
+pub const FOOTER: &str = "Generated-by: AI";
 /// The longest `generatedBy`, in characters.
 pub const FOOTER_LIMIT: usize = 200;
 

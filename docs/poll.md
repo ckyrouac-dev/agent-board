@@ -1824,7 +1824,7 @@ bounds the per-repository pull request steps only: activity reads,
 `operatorComments` and `lockCollaboratorItems` keep their own bounds.
 
 `generatedBy` (one trimmed line of at most 200 characters; absent by default,
-which keeps `Generated-by: https://github.com/cgwalters/#llms`) is the
+which keeps `Generated-by: AI`) is the
 attribution the poll's comments and the supervisor executor's writes end
 with, and the one the executor strips from the agent's text before signing
 it once (agent-board#226).

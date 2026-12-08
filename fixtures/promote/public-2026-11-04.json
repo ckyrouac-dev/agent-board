@@ -1415,7 +1415,7 @@
             },
             "created_at": "2026-11-01T14:41:37Z",
             "updated_at": "2026-11-01T14:41:57Z",
-            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: AI"
           },
           {
             "id": 6559513040,
@@ -1425,7 +1425,7 @@
             },
             "created_at": "2026-11-01T14:48:14Z",
             "updated_at": "2026-11-01T14:48:14Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"821891d51ce3f1130fd8a3cbfe440e644389c50c\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"821891d51ce3f1130fd8a3cbfe440e644389c50c\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -1575,7 +1575,7 @@
             },
             "created_at": "2026-11-01T14:41:39Z",
             "updated_at": "2026-11-01T14:41:58Z",
-            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: AI"
           },
           {
             "id": 6559513511,
@@ -1585,7 +1585,7 @@
             },
             "created_at": "2026-11-01T14:48:16Z",
             "updated_at": "2026-11-01T14:48:16Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"f71f78c773be1900bbc295993d377858abc1c8ac\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"f71f78c773be1900bbc295993d377858abc1c8ac\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -1711,7 +1711,7 @@
             },
             "created_at": "2026-10-17T11:54:51Z",
             "updated_at": "2026-10-17T11:54:51Z",
-            "body": "Ready for review since 2026-10-04 (draft, mergeable, no open findings). @cgwalters: please review, or say if it should be dropped or reworked. Asked 2026-10-17.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Ready for review since 2026-10-04 (draft, mergeable, no open findings). @cgwalters: please review, or say if it should be dropped or reworked. Asked 2026-10-17.\n\nGenerated-by: AI"
           },
           {
             "id": 6234226370,
@@ -1731,7 +1731,7 @@
             },
             "created_at": "2026-10-31T17:24:53Z",
             "updated_at": "2026-10-31T17:24:53Z",
-            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":0,\"sha\":\"cb7562e2d44408e393126788877a3393008af4d5\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":0,\"sha\":\"cb7562e2d44408e393126788877a3393008af4d5\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           },
           {
             "id": 6594532127,
@@ -1874,7 +1874,7 @@
             },
             "created_at": "2026-11-01T14:41:40Z",
             "updated_at": "2026-11-01T14:41:59Z",
-            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: AI"
           },
           {
             "id": 6559513840,
@@ -1884,7 +1884,7 @@
             },
             "created_at": "2026-11-01T14:48:18Z",
             "updated_at": "2026-11-01T14:48:18Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"2535786f13f3ffcfd0c407e68ca51c9763661d09\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"2535786f13f3ffcfd0c407e68ca51c9763661d09\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           },
           {
             "id": 6594532819,
@@ -2063,7 +2063,7 @@
             },
             "created_at": "2026-10-17T15:04:52Z",
             "updated_at": "2026-10-17T15:04:52Z",
-            "body": "Restacked by the controller onto #11's new head (`f71f78c`), so the series is #9 → #11 → #22. The rebase was clean. `cargo test -p composefs-ctl` passes (18 passed, 0 failed) and `cargo fmt --check` is clean. Promote upstream in that order.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Restacked by the controller onto #11's new head (`f71f78c`), so the series is #9 → #11 → #22. The rebase was clean. `cargo test -p composefs-ctl` passes (18 passed, 0 failed) and `cargo fmt --check` is clean. Promote upstream in that order.\n\nGenerated-by: AI"
           },
           {
             "id": 6559440827,
@@ -2073,7 +2073,7 @@
             },
             "created_at": "2026-11-01T14:41:42Z",
             "updated_at": "2026-11-01T14:42:01Z",
-            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: AI"
           },
           {
             "id": 6559514303,
@@ -2083,7 +2083,7 @@
             },
             "created_at": "2026-11-01T14:48:21Z",
             "updated_at": "2026-11-01T14:48:21Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"45dfa3557114776dd9cdc9ac0bc5b8acca0e556b\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"45dfa3557114776dd9cdc9ac0bc5b8acca0e556b\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -2218,7 +2218,7 @@
             },
             "created_at": "2026-11-01T14:41:44Z",
             "updated_at": "2026-11-01T14:42:02Z",
-            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: AI"
           },
           {
             "id": 6559514649,
@@ -2228,7 +2228,7 @@
             },
             "created_at": "2026-11-01T14:48:23Z",
             "updated_at": "2026-11-01T14:48:23Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"682639c44807306dc1ce7430553e26a3b81821a9\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"682639c44807306dc1ce7430553e26a3b81821a9\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           },
           {
             "id": 6594533044,
@@ -2363,7 +2363,7 @@
             },
             "created_at": "2026-10-31T19:09:22Z",
             "updated_at": "2026-10-31T19:09:25Z",
-            "body": "<!-- tracker-poll: {\"at\":\"2026-10-31T19:08:28Z\",\"pool\":\"openai\",\"queue\":{\"failed\":null,\"group\":null,\"head\":\"a4e504241c2c73a87c6df0c4f8f43f630e3fc805\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":1,\"run\":41232863999,\"sha\":\"a4e504241c2c73a87c6df0c4f8f43f630e3fc805\"} -->\nFix round 1 of 2 for `a4e504241c2c`: [run](https://github.com/cgwalters-forge/tracker/actions/runs/41232863999).\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"at\":\"2026-10-31T19:08:28Z\",\"pool\":\"openai\",\"queue\":{\"failed\":null,\"group\":null,\"head\":\"a4e504241c2c73a87c6df0c4f8f43f630e3fc805\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":1,\"run\":41232863999,\"sha\":\"a4e504241c2c73a87c6df0c4f8f43f630e3fc805\"} -->\nFix round 1 of 2 for `a4e504241c2c`: [run](https://github.com/cgwalters-forge/tracker/actions/runs/41232863999).\n\nGenerated-by: AI"
           },
           {
             "id": 6547902574,
@@ -2383,7 +2383,7 @@
             },
             "created_at": "2026-10-31T19:29:04Z",
             "updated_at": "2026-10-31T19:29:04Z",
-            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":1,\"sha\":\"5302b327af23f5d142b4e7ac148f0a130baa0788\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":1,\"sha\":\"5302b327af23f5d142b4e7ac148f0a130baa0788\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -2536,7 +2536,7 @@
             },
             "created_at": "2026-11-01T14:41:46Z",
             "updated_at": "2026-11-01T14:42:03Z",
-            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Moved to draft. Pull requests on this midstream stay drafts (tracker#336), and the pass now follows this repository, so an approval of a ready one could land it on main ahead of upstream. Approving a draft is still fine, and the promote flow is unchanged. The lasting fix is https://github.com/cgwalters-forge/agent-board/issues/570.\n\nGenerated-by: AI"
           },
           {
             "id": 6559515029,
@@ -2546,7 +2546,7 @@
             },
             "created_at": "2026-11-01T14:48:25Z",
             "updated_at": "2026-11-01T14:48:25Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"866b6ce9050782c50eb0fec1c08b37cebec93dc6\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"866b6ce9050782c50eb0fec1c08b37cebec93dc6\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -2643,7 +2643,7 @@
             },
             "created_at": "2026-10-31T17:25:02Z",
             "updated_at": "2026-10-31T17:25:02Z",
-            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":0,\"sha\":\"29d8e9e4e2ce0204b56d7a8e0ab47eb298e3291a\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":0,\"sha\":\"29d8e9e4e2ce0204b56d7a8e0ab47eb298e3291a\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -2729,7 +2729,7 @@
             },
             "created_at": "2026-10-31T17:25:05Z",
             "updated_at": "2026-10-31T17:25:05Z",
-            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":0,\"sha\":\"e0314c43b9f94a887bbfa7d952c5e05187bc7e72\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"queue\":{\"failed\":null,\"group\":null,\"head\":\"\",\"jobs\":[],\"queued\":null,\"reasons\":[],\"seen\":\"\",\"since\":null,\"tries\":0},\"rounds\":0,\"sha\":\"e0314c43b9f94a887bbfa7d952c5e05187bc7e72\",\"stopped\":true} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -2815,7 +2815,7 @@
             },
             "created_at": "2026-11-01T12:41:33Z",
             "updated_at": "2026-11-01T12:41:33Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"d6ee3e0efbb50460b757bb3b660b4786efed4235\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"d6ee3e0efbb50460b757bb3b660b4786efed4235\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           },
           {
             "id": 6558949103,
@@ -2825,7 +2825,7 @@
             },
             "created_at": "2026-11-01T13:59:50Z",
             "updated_at": "2026-11-01T13:59:50Z",
-            "body": "Back to draft. I marked this ready by mistake: pull requests on this midstream stay drafts so nothing lands on its main ahead of upstream (tracker#336), and the operator promotes the work from here.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Back to draft. I marked this ready by mistake: pull requests on this midstream stay drafts so nothing lands on its main ahead of upstream (tracker#336), and the operator promotes the work from here.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -2920,7 +2920,7 @@
             },
             "created_at": "2026-11-01T12:52:15Z",
             "updated_at": "2026-11-01T12:52:15Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"a9beb73a17883dea8f164ada4459712d33c7057e\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"a9beb73a17883dea8f164ada4459712d33c7057e\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           },
           {
             "id": 6558949765,
@@ -2930,7 +2930,7 @@
             },
             "created_at": "2026-11-01T13:59:54Z",
             "updated_at": "2026-11-01T13:59:54Z",
-            "body": "Back to draft. I marked this ready by mistake: pull requests on this midstream stay drafts so nothing lands on its main ahead of upstream (tracker#336), and the operator promotes the work from here.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Back to draft. I marked this ready by mistake: pull requests on this midstream stay drafts so nothing lands on its main ahead of upstream (tracker#336), and the operator promotes the work from here.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -3025,7 +3025,7 @@
             },
             "created_at": "2026-11-01T13:13:07Z",
             "updated_at": "2026-11-01T13:13:07Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"35b173f0efe45f717e84612e7248542010d2e4da\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"35b173f0efe45f717e84612e7248542010d2e4da\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           },
           {
             "id": 6558950583,
@@ -3035,7 +3035,7 @@
             },
             "created_at": "2026-11-01T13:59:58Z",
             "updated_at": "2026-11-01T13:59:58Z",
-            "body": "Back to draft. I marked this ready by mistake: pull requests on this midstream stay drafts so nothing lands on its main ahead of upstream (tracker#336), and the operator promotes the work from here.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "Back to draft. I marked this ready by mistake: pull requests on this midstream stay drafts so nothing lands on its main ahead of upstream (tracker#336), and the operator promotes the work from here.\n\nGenerated-by: AI"
           },
           {
             "id": 6594532578,
@@ -3149,7 +3149,7 @@
             },
             "created_at": "2026-11-01T15:09:50Z",
             "updated_at": "2026-11-01T15:09:50Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"cad725d42b9d65398c212d67c5ceea56217cc366\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"cad725d42b9d65398c212d67c5ceea56217cc366\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           },
           {
             "id": 6594532321,
@@ -3254,7 +3254,7 @@
             },
             "created_at": "2026-11-01T15:09:52Z",
             "updated_at": "2026-11-01T15:09:52Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"9040842f626e190349279e1518e48f5ad83ba6ce\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"9040842f626e190349279e1518e48f5ad83ba6ce\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -3340,7 +3340,7 @@
             },
             "created_at": "2026-11-01T20:07:29Z",
             "updated_at": "2026-11-01T20:07:29Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"31454aea976c3b183aaedcff06ac31b3cfc3eb85\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"31454aea976c3b183aaedcff06ac31b3cfc3eb85\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }
@@ -3426,7 +3426,7 @@
             },
             "created_at": "2026-11-03T00:19:24Z",
             "updated_at": "2026-11-03T00:19:24Z",
-            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"2174176f75c745e910f30d79ec70cb29a79b74e7\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: https://github.com/cgwalters/#llms"
+            "body": "<!-- tracker-poll: {\"rounds\":0,\"sha\":\"2174176f75c745e910f30d79ec70cb29a79b74e7\",\"stopped\":true,\"queue\":{\"head\":\"\",\"seen\":\"\",\"tries\":0,\"jobs\":[],\"failed\":null,\"reasons\":[],\"group\":null,\"since\":null,\"queued\":null}} -->\nThe poll stopped following this pull request: a draft with no checkpoint; mark it ready if the work is complete. It is labelled `needs-human`; remove the label to have the poll start again on it, with fresh fix rounds.\n\nGenerated-by: AI"
           }
         ]
       }

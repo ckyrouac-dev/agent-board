@@ -115,7 +115,7 @@ fn draft_format() {
             Inline {
                 path: "src/libostree/ostree-repo-finder-mount.c".into(),
                 line: 342,
-                body: "(low) Unrelated reformatting.\n\nGenerated-by: https://github.com/cgwalters/#llms".into(),
+                body: "(low) Unrelated reformatting.\n\nGenerated-by: AI".into(),
             },
         ]
     );
@@ -1049,7 +1049,7 @@ fn review_request() -> Value {
             {"path": "src/libostree/ostree-sysroot-deploy.c", "line": 3415, "side": "RIGHT",
              "body": "*Important*: this waits without a timeout.\n\n```c\nwaitpid (pid, &status, 0);\n```"},
             {"path": "src/libostree/ostree-repo-finder-mount.c", "line": 342, "side": "RIGHT",
-             "body": "(low) Unrelated reformatting.\n\nGenerated-by: https://github.com/cgwalters/#llms"}]})
+             "body": "(low) Unrelated reformatting.\n\nGenerated-by: AI"}]})
 }
 
 /// The id the fake gave the bot's claim.
