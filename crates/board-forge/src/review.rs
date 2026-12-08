@@ -328,6 +328,9 @@ fn header(block: &str) -> Result<BTreeMap<&str, &str>> {
     Ok(fields)
 }
 
+/// The first line of the tail agentic-job's publisher appends to a comment.
+const PUBLISHED_MARKER: &str = "<!-- agentic-job-applied:";
+
 fn trimmed(lines: &[&str]) -> String {
     lines.join("\n").trim().to_owned()
 }
@@ -381,6 +384,9 @@ pub fn parse(text: &str, checkbox: &str) -> Result<Draft> {
     let mut lines = text
         .lines()
         .skip(*end)
+        // A draft an agentic-job run posted as a comment ends with the
+        // publisher's marker, run link and tracking comments: not review text.
+        .take_while(|l| !l.starts_with(PUBLISHED_MARKER))
         .filter(|l| !is_checkbox(l, checkbox))
         .skip_while(|l| l.trim().is_empty());
     ensure!(
